@@ -71,25 +71,4 @@
 - **ObservableList** - наблюдаемый список для TableView
 
 ## Архитектура системы
-```plantuml
-@startuml
-class Product {
-    -id: Integer
-    -name: String
-    -count: Integer
-    -tag: Tag
-    -status: String
-}
-
-interface ProductDAO {
-    +getAllProducts()
-    +getProductById()
-    +addProduct()
-    +updateProduct()
-    +deleteProduct()
-}
-
-ProductDAO <|.. MemoryProductDAO
-ProductDAO <|.. MySQLProductDAO
-ProductDAO <|.. PostgresProductDAO
-@enduml
+![jLN1RXCn4BtxAwnSI4691CSeYjfILLHgQMcuS7Izqws9rrvvPoi2v50uzi0V8F47LKMXAXH-mVj7ECHEbdKKL24YhJPwxtbctcJ6MI-G6ImpIOgHK3apBAEfqMM-eqx026IA0trK8tF6Hoo58OubK0FSAL89HC8nKjJKYFG4QIAcZD2Aa7lKVgpExAtzOI_jRNLkhwZzQI_iZRsgtbNdn](https://github.com/user-attachments/assets/b3c00fbe-d58d-4ce1-8d97-0a79aba7c45d)
